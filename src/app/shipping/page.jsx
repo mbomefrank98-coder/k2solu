@@ -4,7 +4,7 @@ import { FaShippingFast, FaGlobeAmericas, FaShieldAlt, FaCheckCircle } from 'rea
 export const metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionstore.com'),
   title: 'Shipping & Delivery Policy',
-  description: 'Learn about K2SolutionStore shipping methods, delivery times, discreet international shipping, order tracking and free shipping on orders over €100 for K2 paper, spray, powder and etomidate.',
+  description: 'K2SolutionStore shipping methods, 72h dispatch window, tracked discreet international delivery to 50+ countries, and order tracking.',
   keywords: [
     'k2 paper shipping', 'discreet shipping', 'international shipping',
     'buy k2 online delivery', 'etomidate shipping', 'K2SolutionStore shipping',

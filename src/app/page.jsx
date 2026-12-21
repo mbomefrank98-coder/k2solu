@@ -10,8 +10,8 @@ const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionstor
 
 export const metadata = {
   metadataBase: new URL(BASE_URL),
-  title: 'Buy K2 Paper, Liquid Spray, Powder, Etomidate & K-Pods Online',
-  description: 'Buy K2 paper sheets, K2 liquid spray, cannabinoid K2 powder, research-grade etomidate, vapes and K-Pods online at K2SolutionStore.com. Premium quality and discreet worldwide shipping.',
+  title: 'K2 Paper, Liquid Spray, Powder, Etomidate & K-Pods',
+  description: 'Shop K2 paper sheets, liquid spray, cannabinoid powder, etomidate and K-Pods at K2SolutionStore.com. Batch-verified quality, BTC checkout, 72h discreet shipping.',
   keywords: [
     'k2 paper sheets', 'k2 paper', 'k2 infused paper', 'k2 spice paper',
     'k2 liquid spray', 'k2 spray', 'liquid k2', 'k2 spice',

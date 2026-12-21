@@ -23,7 +23,6 @@ import { FaWhatsapp } from 'react-icons/fa';
 import { HiOutlineEnvelope } from 'react-icons/hi2';
 import Hero from '@/components/home/Hero';
 import ProductCard from '@/components/product/ProductCard';
-import SEOKeywords from '@/components/seo/SEOKeywords';
 import HomeSEOContent from '@/components/seo/HomeSEOContent';
 
 const fadeUp = {
@@ -478,7 +477,6 @@ function CTA() {
 export default function HomeClient({ featuredProducts }) {
   return (
     <div className="min-h-screen">
-      <SEOKeywords />
       <Hero />
       <Categories />
       <Featured products={featuredProducts} />

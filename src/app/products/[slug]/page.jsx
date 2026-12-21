@@ -75,26 +75,37 @@ export async function generateMetadata({ params }) {
   const absoluteImage = product.images?.[0]?.startsWith('http')
     ? product.images[0]
     : `${baseUrl}${product.images?.[0] || '/images/logo.png'}`;
+  const cleanDesc = (product.description || '').replace(/\s+/g, ' ').trim();
+  const metaDesc = cleanDesc
+    ? (cleanDesc.length > 155 ? `${cleanDesc.slice(0, 152).replace(/\s+\S*$/, '')}…` : cleanDesc)
+    : `Buy ${product.name} online at K2SolutionStore. Batch-verified quality, BTC payment, and discreet 72h worldwide shipping.`;
+
   return {
     metadataBase: new URL(baseUrl),
-    title: product.name,
-    description:
-      product.description?.slice(0, 155) ||
-      `Buy ${product.name} online at K2SolutionStore. Discreet worldwide shipping.`,
+    title: `${product.name} — Buy Online`,
+    description: metaDesc,
     keywords: [
       product.name,
       `${product.name} for sale`,
       `buy ${product.name} online`,
       product.category,
       'K2SolutionStore',
+      'k2solutionstore.com',
     ],
     alternates: { canonical: `/products/${slug}` },
     openGraph: {
+      siteName: 'K2SolutionStore',
       title: `${product.name} | K2SolutionStore`,
-      description: product.description?.slice(0, 155) || `Buy ${product.name} online.`,
+      description: metaDesc,
       url: `/products/${slug}`,
       type: 'website',
-      images: [{ url: absoluteImage }],
+      images: [{ url: absoluteImage, alt: product.name }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${product.name} | K2SolutionStore`,
+      description: metaDesc,
+      images: [absoluteImage],
     },
   };
 }

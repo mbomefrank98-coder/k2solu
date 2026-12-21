@@ -16,7 +16,6 @@ const columns = [
       { href: '/products?category=k2-powder', label: 'K2 Powder' },
       { href: '/products?category=etomidate', label: 'Etomidate' },
       { href: '/products?category=vapes-kpods', label: 'Vapes / K-Pods' },
-      { href: '/products?category=benzos', label: 'Benzos' },
       { href: '/products?category=opioids', label: 'Opioids' },
     ],
   },

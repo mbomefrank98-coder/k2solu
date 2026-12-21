@@ -27,7 +27,6 @@ const shopCategories = [
   { href: '/products?category=k2-powder', label: 'K2 Powder', desc: 'Pure cannabinoid powder', emoji: '⚗️' },
   { href: '/products?category=etomidate', label: 'Etomidate', desc: 'Research powders & crystals', emoji: '🔬' },
   { href: '/products?category=vapes-kpods', label: 'Vapes / K-Pods', desc: 'Pre-filled pods & kits', emoji: '💨' },
-  { href: '/products?category=benzos', label: 'Benzos', desc: 'Research-grade benzo analogues', emoji: '💊' },
   { href: '/products?category=opioids', label: 'Opioids', desc: 'Research-grade opioid reference compounds', emoji: '🔬' },
 ];
 
