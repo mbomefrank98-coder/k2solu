@@ -38,7 +38,7 @@ export default function AboutPage() {
               Premium K2 paper, liquid spray and powder — shipped fast and discreet, worldwide.
             </h1>
             <p className="text-lg leading-relaxed text-bone-muted">
-              K2SolutionPro is a specialist supplier of K2 paper sheets, K2 liquid spray, cannabinoid K2 powder, research-grade etomidate and K-Pods. We serve customers across more than 50 countries with consistent quality, fast dispatch and plain, discreet packaging on every order.
+              K2SolutionStore is a specialist supplier of K2 paper sheets, K2 liquid spray, cannabinoid K2 powder, research-grade etomidate and K-Pods. We serve customers across more than 50 countries with consistent quality, fast dispatch and plain, discreet packaging on every order.
             </p>
           </motion.div>
         </div>
@@ -72,7 +72,7 @@ export default function AboutPage() {
           <h2 className="h-display mb-6 text-2xl md:text-3xl">Our story</h2>
           <div className="space-y-5 leading-relaxed text-bone-muted">
             <p>
-              K2SolutionPro was founded on a simple premise: getting strong, high-quality K2 products shouldn&apos;t be complicated or risky. We set out to build a store that pairs consistent product with the speed and discretion customers expect.
+              K2SolutionStore was founded on a simple premise: getting strong, high-quality K2 products shouldn&apos;t be complicated or risky. We set out to build a store that pairs consistent product with the speed and discretion customers expect.
             </p>
             <p>
               Today our catalog focuses on <strong className="text-bone">K2 paper sheets, K2 liquid spray, cannabinoid K2 powder, research-grade etomidate and K-Pods</strong>. Every batch we stock is quality-checked before it&apos;s listed, so you get the same strong product every time.

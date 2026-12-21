@@ -110,10 +110,10 @@ export default function CheckoutPage() {
                   WhatsApp support &rarr;
                 </a>
                 <a
-                  href="mailto:info@k2solutionpro.com?subject=Order%20support"
+                  href="mailto:info@k2solutionstore.com?subject=Order%20support"
                   className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-volt transition-colors hover:text-bone"
                 >
-                  info@k2solutionpro.com &rarr;
+                  info@k2solutionstore.com &rarr;
                 </a>
               </div>
             </div>

@@ -18,7 +18,7 @@ export async function GET(request) {
     if (!email) {
       return NextResponse.json({ 
         message: 'Email parameter is required',
-        example: '/api/setup/remove-admin?email=admin@k2solutionpro.com'
+        example: '/api/setup/remove-admin?email=admin@k2solutionstore.com'
       }, { status: 400 });
     }
     

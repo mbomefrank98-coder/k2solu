@@ -1,21 +1,21 @@
 export const metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionpro.com'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionstore.com'),
   title: 'FAQ | Buy K2, Etomidate & K-Pods Online',
-  description: 'Get answers about buying K2 paper sheets, K2 liquid spray, K2 powder, etomidate, vapes and K-Pods online, shipping, payments and product quality at K2SolutionPro.',
+  description: 'Get answers about buying K2 paper sheets, K2 liquid spray, K2 powder, etomidate, vapes and K-Pods online, shipping, payments and product quality at K2SolutionStore.',
   keywords: [
     'k2 FAQ', 'buy k2 online FAQ',
     'k2 paper sheets', 'k2 liquid spray', 'k2 powder',
     'etomidate', 'etomidate powder', 'buy etomidate',
     'etomidate vape', 'k-pods', 'vape pods',
     'k2 shipping', 'payment methods',
-    'K2SolutionPro support',
+    'K2SolutionStore support',
   ],
   alternates: {
     canonical: '/faq',
   },
   openGraph: {
-    title: 'FAQ | Buy K2, Etomidate & K-Pods Online | K2SolutionPro',
-    description: 'Get answers about ordering, shipping, payments and product quality at K2SolutionPro.',
+    title: 'FAQ | Buy K2, Etomidate & K-Pods Online | K2SolutionStore',
+    description: 'Get answers about ordering, shipping, payments and product quality at K2SolutionStore.',
     url: '/faq',
     type: 'website',
   },

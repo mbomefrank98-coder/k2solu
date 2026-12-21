@@ -117,7 +117,7 @@ Total: ${money(totals.total)}
 
     // 1. Notify the store
     const notification = await transporter.sendMail({
-      from: `"K2SolutionPro Orders" <${FROM_EMAIL}>`,
+      from: `"K2SolutionStore Orders" <${FROM_EMAIL}>`,
       to: STORE_EMAIL,
       replyTo: email,
       subject: `New Order Request ${reference} - ${money(totals.total)}`,
@@ -165,7 +165,7 @@ Total: ${money(totals.total)}
       </center>
     </div>
     <div style="background:#f8f9fa;padding:18px;text-align:center;border-top:1px solid #e9ecef;">
-      <p style="margin:4px 0;color:#6c757d;font-size:12px;"><strong>K2SolutionPro</strong> - Order request from website checkout</p>
+      <p style="margin:4px 0;color:#6c757d;font-size:12px;"><strong>K2SolutionStore</strong> - Order request from website checkout</p>
     </div>
   </div>
 </body>
@@ -176,20 +176,20 @@ Total: ${money(totals.total)}
     let confirmation = { messageId: 'not-sent', status: 'skipped' };
     try {
       confirmation = await transporter.sendMail({
-        from: `"K2SolutionPro" <${FROM_EMAIL}>`,
+        from: `"K2SolutionStore" <${FROM_EMAIL}>`,
         to: email,
         replyTo: STORE_EMAIL,
-        subject: `Order request received (${reference}) - K2SolutionPro`,
+        subject: `Order request received (${reference}) - K2SolutionStore`,
         text: `Dear ${name},
 
-Thank you for your order request with K2SolutionPro.
+Thank you for your order request with K2SolutionStore.
 
 We have received your request and will reply within 24 hours with secure payment instructions.
 ${detailsText}
 If you have any questions, reply to this email or contact ${STORE_EMAIL}.
 
 Best regards,
-The K2SolutionPro Team`,
+The K2SolutionStore Team`,
         html: `
 <!DOCTYPE html>
 <html>
@@ -232,12 +232,12 @@ The K2SolutionPro Team`,
         Questions? Reply to this email or contact
         <a href="mailto:${STORE_EMAIL}" style="color:#0284c7;text-decoration:none;">${STORE_EMAIL}</a>.
       </p>
-      <p style="color:#555;margin-top:18px;">Best regards,<br><strong>The K2SolutionPro Team</strong></p>
+      <p style="color:#555;margin-top:18px;">Best regards,<br><strong>The K2SolutionStore Team</strong></p>
     </div>
     <div style="background:#f8f9fa;padding:22px;text-align:center;border-top:1px solid #e9ecef;">
-      <div style="font-size:19px;font-weight:700;color:#1f5744;margin-bottom:8px;">K2SolutionPro</div>
+      <div style="font-size:19px;font-weight:700;color:#1f5744;margin-bottom:8px;">K2SolutionStore</div>
       <p style="margin:4px 0;color:#6c757d;font-size:12px;">K2 Paper Sheets • K2 Liquid Spray • K2 Powder</p>
-      <p style="margin-top:12px;font-size:11px;color:#999;">&copy; ${new Date().getFullYear()} K2SolutionPro. All rights reserved.</p>
+      <p style="margin-top:12px;font-size:11px;color:#999;">&copy; ${new Date().getFullYear()} K2SolutionStore. All rights reserved.</p>
     </div>
   </div>
 </body>

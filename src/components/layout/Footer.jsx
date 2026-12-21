@@ -92,8 +92,8 @@ export default function Footer() {
             </p>
             <div className="mt-6 flex gap-2">
               <a href="https://wa.me/17406027691" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="h-10 w-10 grid place-items-center rounded-full border border-line text-bone-muted hover:text-volt hover:border-volt/60 transition-colors"><FaWhatsapp size={17} /></a>
-              <a href="https://t.me/K2solutionpro" target="_blank" rel="noopener noreferrer" aria-label="Telegram" className="h-10 w-10 grid place-items-center rounded-full border border-line text-bone-muted hover:text-volt hover:border-volt/60 transition-colors"><FaTelegramPlane size={17} /></a>
-              <a href="mailto:info@k2solutionpro.com?subject=Order%20request" aria-label="Email" className="h-10 w-10 grid place-items-center rounded-full border border-line text-bone-muted hover:text-volt hover:border-volt/60 transition-colors"><HiOutlineEnvelope size={17} /></a>
+              <a href="https://t.me/K2solutionstore" target="_blank" rel="noopener noreferrer" aria-label="Telegram" className="h-10 w-10 grid place-items-center rounded-full border border-line text-bone-muted hover:text-volt hover:border-volt/60 transition-colors"><FaTelegramPlane size={17} /></a>
+              <a href="mailto:info@k2solutionstore.com?subject=Order%20request" aria-label="Email" className="h-10 w-10 grid place-items-center rounded-full border border-line text-bone-muted hover:text-volt hover:border-volt/60 transition-colors"><HiOutlineEnvelope size={17} /></a>
             </div>
           </div>
 
@@ -124,7 +124,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-line/70">
         <div className="wrap py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[12px] text-bone-faint">
-          <p>&copy; {new Date().getFullYear()} K2SolutionPro &middot; k2solutionpro.com</p>
+          <p>&copy; {new Date().getFullYear()} K2SolutionStore &middot; k2solutionstore.com</p>
           <p className="flex items-center gap-2"><span className="status-dot animate-pulse2" /> All systems operational</p>
           <p className="flex items-center gap-1.5">Research use only <HiOutlineArrowUpRight size={12} className="opacity-50" /></p>
         </div>

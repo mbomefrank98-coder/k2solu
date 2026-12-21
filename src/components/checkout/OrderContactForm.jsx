@@ -15,7 +15,7 @@ import {
 } from 'react-icons/fa';
 
 const WHATSAPP_NUMBER = '17406027691'; // +1 740-602-7691
-const ORDER_EMAIL = 'info@k2solutionpro.com';
+const ORDER_EMAIL = 'info@k2solutionstore.com';
 
 function buildMessage({ name, contact, address, notes }, cart, orderDetails) {
   const itemLines = cart
@@ -29,8 +29,8 @@ function buildMessage({ name, contact, address, notes }, cart, orderDetails) {
     .join('\n');
 
   return [
-    '*K2SolutionPro — New Order Request*',
-    '_k2solutionpro.com_',
+    '*K2SolutionStore — New Order Request*',
+    '_k2solutionstore.com_',
     '',
     '───────────────────',
     '  CUSTOMER DETAILS',
@@ -55,8 +55,8 @@ function buildMessage({ name, contact, address, notes }, cart, orderDetails) {
     '',
     '───────────────────',
     'Payment: Bitcoin (BTC)',
-    'Telegram: t.me/K2solutionpro',
-    'Email: info@k2solutionpro.com',
+    'Telegram: t.me/K2solutionstore',
+    'Email: info@k2solutionstore.com',
   ]
     .filter((line) => line !== null)
     .join('\n');
@@ -124,7 +124,7 @@ export default function OrderContactForm({ cart, orderDetails }) {
     const text = encodeURIComponent(message);
 
     if (method === 'telegram') {
-      const url = `https://t.me/K2solutionpro?text=${text}`;
+      const url = `https://t.me/K2solutionstore?text=${text}`;
       window.open(url, '_blank', 'noopener,noreferrer');
       return;
     }
@@ -135,7 +135,7 @@ export default function OrderContactForm({ cart, orderDetails }) {
 
   const methodLabels = {
     whatsapp: { title: 'WhatsApp', field: 'WhatsApp number', placeholder: '+1 740-602-7691', Icon: FaWhatsapp, verb: 'WhatsApp' },
-    telegram: { title: 'Telegram', field: 'Telegram username', placeholder: '@K2solutionpro', Icon: FaTelegramPlane, verb: 'Telegram' },
+    telegram: { title: 'Telegram', field: 'Telegram username', placeholder: '@K2solutionstore', Icon: FaTelegramPlane, verb: 'Telegram' },
     email: { title: 'Email', Icon: FaEnvelope, verb: 'email' },
   };
   const active = methodLabels[method];

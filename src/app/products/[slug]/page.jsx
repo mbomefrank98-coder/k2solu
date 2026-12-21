@@ -71,7 +71,7 @@ export async function generateMetadata({ params }) {
     return { title: 'Product Not Found' };
   }
 
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionpro.com';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionstore.com';
   const absoluteImage = product.images?.[0]?.startsWith('http')
     ? product.images[0]
     : `${baseUrl}${product.images?.[0] || '/images/logo.png'}`;
@@ -80,17 +80,17 @@ export async function generateMetadata({ params }) {
     title: product.name,
     description:
       product.description?.slice(0, 155) ||
-      `Buy ${product.name} online at K2SolutionPro. Discreet worldwide shipping.`,
+      `Buy ${product.name} online at K2SolutionStore. Discreet worldwide shipping.`,
     keywords: [
       product.name,
       `${product.name} for sale`,
       `buy ${product.name} online`,
       product.category,
-      'K2SolutionPro',
+      'K2SolutionStore',
     ],
     alternates: { canonical: `/products/${slug}` },
     openGraph: {
-      title: `${product.name} | K2SolutionPro`,
+      title: `${product.name} | K2SolutionStore`,
       description: product.description?.slice(0, 155) || `Buy ${product.name} online.`,
       url: `/products/${slug}`,
       type: 'website',

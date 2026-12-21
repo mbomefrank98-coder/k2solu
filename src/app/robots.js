@@ -1,4 +1,4 @@
-const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionpro.com';
+const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionstore.com';
 
 export default function robots() {
   return {

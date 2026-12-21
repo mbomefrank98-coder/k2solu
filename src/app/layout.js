@@ -13,23 +13,23 @@ import WhatsAppButton from "@/components/common/WhatsAppButton";
 import AuthProvider from "@/components/auth/AuthProvider";
 import CartProvider from "@/components/cart/CartProvider";
 
-const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionpro.com';
+const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionstore.com';
 
 export const metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: 'K2SolutionPro | K2 Paper, Liquid Spray, Powder, Etomidate & K-Pods',
-    template: '%s | K2SolutionPro',
+    default: 'K2SolutionStore | K2 Paper, Liquid Spray, Powder, Etomidate & K-Pods',
+    template: '%s | K2SolutionStore',
   },
-  description: 'Buy K2 paper sheets, K2 liquid spray, cannabinoid K2 powder, research-grade etomidate, vapes and K-Pods online at K2SolutionPro.com. Premium quality and discreet worldwide shipping.',
+  description: 'Buy K2 paper sheets, K2 liquid spray, cannabinoid K2 powder, research-grade etomidate, vapes and K-Pods online at K2SolutionStore.com. Premium quality and discreet worldwide shipping.',
   keywords: [
     'k2 paper sheets', 'k2 paper', 'k2 liquid spray', 'k2 spray', 'k2 powder',
     'cannabinoids k2 powder', 'k2 spice', 'k2 spice paper',
     'etomidate', 'etomidate powder', 'etomidate for sale', 'buy etomidate',
     'etomidate vape', 'k-pods', 'etomidate k-pods', 'vape pods',
-    'buy k2 online', 'k2 for sale', 'k2solutionpro',
+    'buy k2 online', 'k2 for sale', 'k2solutionstore',
   ],
-  other: { 'theme-color': '#1a2634' },
+  other: { 'theme-color': '#121114' },
   robots: {
     index: true,
     follow: true,
@@ -45,21 +45,21 @@ export const metadata = {
     type: 'website',
     locale: 'en_US',
     url: BASE_URL,
-    siteName: 'K2SolutionPro',
-    title: 'K2SolutionPro | K2 Paper, Liquid Spray, Powder, Etomidate & K-Pods',
+    siteName: 'K2SolutionStore',
+    title: 'K2SolutionStore | K2 Paper, Liquid Spray, Powder, Etomidate & K-Pods',
     description: 'Premium K2 paper sheets, K2 liquid spray, K2 powder, research-grade etomidate and K-Pods. Worldwide discreet shipping.',
     images: [
       {
         url: `${BASE_URL}/images/logo.png`,
         width: 1200,
         height: 630,
-        alt: 'K2SolutionPro — K2 Paper, Spray, Powder, Etomidate & K-Pods',
+        alt: 'K2SolutionStore — K2 Paper, Spray, Powder, Etomidate & K-Pods',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'K2SolutionPro | K2 Paper, Liquid Spray, Powder, Etomidate & K-Pods',
+    title: 'K2SolutionStore | K2 Paper, Liquid Spray, Powder, Etomidate & K-Pods',
     description: 'Premium K2 paper sheets, K2 liquid spray, K2 powder, research-grade etomidate and K-Pods. Worldwide discreet shipping.',
     images: [`${BASE_URL}/images/logo.png`],
   },
@@ -111,9 +111,9 @@ export default function RootLayout({ children }) {
             <Toaster
               position="bottom-center"
               toastOptions={{
-                style: { background: '#22303f', color: '#eef3f7', border: '1px solid #3e5468', borderRadius: 14, fontSize: 13 },
-                success: { iconTheme: { primary: '#3fe0cf', secondary: '#07202a' } },
-                error: { iconTheme: { primary: '#ff8a5b', secondary: '#141d28' } },
+                style: { background: '#19171c', color: '#f5f3f5', border: '1px solid #3b3543', borderRadius: 14, fontSize: 13 },
+                success: { iconTheme: { primary: '#e11d48', secondary: '#ffffff' } },
+                error: { iconTheme: { primary: '#f59e0b', secondary: '#121114' } },
               }}
             />
             <WhatsAppButton />
@@ -133,7 +133,7 @@ export default function RootLayout({ children }) {
             (function(){
             var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
             s1.async=true;
-            s1.src='https://embed.tawk.to/6af2d6ca83ad0c3c3fd2e21c/1k729e2b7';
+            s1.src='https://embed.tawk.to/6b2908fda27d1c43c9197e0f/1kac4m8aq';
             s1.charset='UTF-8';
             s1.setAttribute('crossorigin','*');
             s0.parentNode.insertBefore(s1,s0);

@@ -1,45 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512" fill="none">
   <defs>
-    <linearGradient id="k2sp-ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3fe0cf"/>
-      <stop offset="0.55" stop-color="#28b8c9"/>
-      <stop offset="1" stop-color="#1558b8"/>
+    <linearGradient id="k2ss-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="0.5" stop-color="#e11d48"/>
+      <stop offset="1" stop-color="#9f1239"/>
     </linearGradient>
-    <linearGradient id="k2sp-orbit" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#3fe0cf"/>
-      <stop offset="1" stop-color="#1e7fd8"/>
-    </linearGradient>
-    <linearGradient id="k2sp-orbit2" x1="1" y1="0" x2="0" y2="0">
-      <stop offset="0" stop-color="#3fe0cf"/>
-      <stop offset="1" stop-color="#1e7fd8"/>
-    </linearGradient>
-    <radialGradient id="k2sp-orb" cx="0.35" cy="0.3" r="0.75">
-      <stop offset="0" stop-color="#8ee9ff"/>
-      <stop offset="0.45" stop-color="#2a9be3"/>
-      <stop offset="1" stop-color="#1247a6"/>
+    <radialGradient id="k2ss-bg" cx="0.3" cy="0.2" r="0.9">
+      <stop offset="0" stop-color="#1c1820"/>
+      <stop offset="1" stop-color="#121114"/>
     </radialGradient>
-    <pattern id="k2sp-grid" width="25" height="25" patternUnits="userSpaceOnUse">
-      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
-    <filter id="k2sp-glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
+    <radialGradient id="k2ss-glow-fill" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e11d48" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4c0519" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="k2ss-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <rect width="200" height="200" rx="28" fill="#2b3a4e"/><rect width="200" height="200" rx="28" fill="url(#k2sp-grid)"/><rect width="200" height="200" rx="28" fill="#22303f" fill-opacity="0"/>
-  <g transform="translate(100 100) rotate(-32)">
-    <path d="M -95.4 -3.5 A 96 44 0 1 0 95.4 -3.5 A 96 44 0 0 1 -95.4 -3.5 Z" fill="url(#k2sp-orbit)" opacity="0.95"/>
-  </g>
-  <circle cx="100" cy="100" r="50" stroke="url(#k2sp-ring)" stroke-width="13" filter="url(#k2sp-glow)"/>
-  <text x="100" y="101" text-anchor="middle" dominant-baseline="central" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="74" fill="#ffffff">K</text>
-  <g transform="translate(100 100) rotate(122)">
-    <path d="M -95.4 -3.5 A 96 44 0 1 0 95.4 -3.5 A 96 44 0 0 1 -95.4 -3.5 Z" fill="url(#k2sp-orbit2)" opacity="0.95"/>
-  </g>
-  <g transform="translate(100 100) rotate(-32)">
-    <circle cx="-96" cy="0" r="10" fill="url(#k2sp-orb)"/>
-    <circle cx="-48" cy="38" r="7.5" fill="url(#k2sp-orb)"/>
-  </g>
-  <g transform="translate(100 100) rotate(122)">
-    <circle cx="-62" cy="33.5" r="7.5" fill="url(#k2sp-orb)"/>
-  </g>
+  <rect width="200" height="200" rx="44" fill="url(#k2ss-bg)"/>
+  <circle cx="100" cy="100" r="84" fill="url(#k2ss-glow-fill)"/>
+  <polygon points="100,16 173,58 173,142 100,184 27,142 27,58" fill="#121114" fill-opacity="0.85" stroke="url(#k2ss-grad)" stroke-width="8" stroke-linejoin="round" filter="url(#k2ss-glow)"/>
+  <polygon points="100,30 161,65 161,135 100,170 39,135 39,65" stroke="#fb7185" stroke-opacity="0.22" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M72 62 H89 V94 L121 62 H143 L107 98 L146 138 H122 L89 104 V138 H72 Z" fill="#ffffff"/>
+  <path d="M121 62 H143 L107 98 L96 87 Z" fill="url(#k2ss-grad)"/>
 </svg>

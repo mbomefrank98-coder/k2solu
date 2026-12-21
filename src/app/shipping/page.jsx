@@ -2,12 +2,12 @@ import Link from 'next/link';
 import { FaShippingFast, FaGlobeAmericas, FaShieldAlt, FaCheckCircle } from 'react-icons/fa';
 
 export const metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionpro.com'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2solutionstore.com'),
   title: 'Shipping & Delivery Policy',
-  description: 'Learn about K2SolutionPro shipping methods, delivery times, discreet international shipping, order tracking and free shipping on orders over €100 for K2 paper, spray, powder and etomidate.',
+  description: 'Learn about K2SolutionStore shipping methods, delivery times, discreet international shipping, order tracking and free shipping on orders over €100 for K2 paper, spray, powder and etomidate.',
   keywords: [
     'k2 paper shipping', 'discreet shipping', 'international shipping',
-    'buy k2 online delivery', 'etomidate shipping', 'K2SolutionPro shipping',
+    'buy k2 online delivery', 'etomidate shipping', 'K2SolutionStore shipping',
     'track order', '72h dispatch',
   ],
   alternates: { canonical: '/shipping' },
@@ -136,7 +136,7 @@ export default function ShippingPolicyPage() {
           <ul className="space-y-2 ml-1">
             {[
               ['Unmarked Packaging', 'Plain, neutral boxes or envelopes with no branding'],
-              ['Generic Sender Name', 'No mention of "K2SolutionPro" on the package'],
+              ['Generic Sender Name', 'No mention of "K2SolutionStore" on the package'],
               ['Secure Sealing', 'Tamper-evident packaging to ensure product integrity'],
               ['Proper Cushioning', 'Products are carefully packed to prevent damage'],
               ['Confidential Labels', 'No product descriptions on shipping labels'],
@@ -215,7 +215,7 @@ export default function ShippingPolicyPage() {
           <div className="border border-volt/30 bg-volt/5 rounded-xl p-4 text-sm text-bone mb-6">
             <strong>Shipping Restrictions:</strong> Please message us on{' '}
             <a href="https://wa.me/17406027691" target="_blank" rel="noopener noreferrer" className="underline">WhatsApp</a> or by{' '}
-            <a href="mailto:info@k2solutionpro.com" className="underline">email</a>{' '}
+            <a href="mailto:info@k2solutionstore.com" className="underline">email</a>{' '}
             to verify if we can ship to your country before placing an order.
           </div>
 
@@ -246,7 +246,7 @@ export default function ShippingPolicyPage() {
             <li>Look for delivery notices or alternative drop-off locations</li>
             <li>Wait 24 hours as carriers sometimes mark packages delivered early</li>
             <li>Contact the shipping carrier directly with your tracking number</li>
-            <li>If still missing after 48 hours, contact us on <a href="https://wa.me/17406027691" target="_blank" rel="noopener noreferrer" className="text-volt hover:underline">WhatsApp</a> or by <a href="mailto:info@k2solutionpro.com" className="text-volt hover:underline">email</a></li>
+            <li>If still missing after 48 hours, contact us on <a href="https://wa.me/17406027691" target="_blank" rel="noopener noreferrer" className="text-volt hover:underline">WhatsApp</a> or by <a href="mailto:info@k2solutionstore.com" className="text-volt hover:underline">email</a></li>
           </ol>
           <div className="border border-signal/40 bg-signal/10 rounded-xl p-4 text-sm text-bone-muted mb-6">
             <strong>Note:</strong> We are not responsible for packages stolen after delivery confirmation. Consider using a secure delivery location.
@@ -310,7 +310,7 @@ export default function ShippingPolicyPage() {
           <p className="mb-5">Need help with your shipment? We&apos;re here to assist:</p>
           <div className="border border-line rounded-xl p-5 space-y-2 text-sm mb-6">
             <p><strong>WhatsApp:</strong> <a href="https://wa.me/17406027691" target="_blank" rel="noopener noreferrer" className="text-volt hover:underline">+1 740-602-7691</a></p>
-            <p><strong>Email:</strong> <a href="mailto:info@k2solutionpro.com" className="text-volt hover:underline">info@k2solutionpro.com</a></p>
+            <p><strong>Email:</strong> <a href="mailto:info@k2solutionstore.com" className="text-volt hover:underline">info@k2solutionstore.com</a></p>
             <p><strong>Response Time:</strong> Within 24 hours</p>
             <p className="text-bone-faint text-xs pt-2">Please include your order number and tracking information when contacting us about shipping issues.</p>
           </div>

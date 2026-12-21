@@ -14,14 +14,14 @@ const CHANNELS = [
   },
   {
     label: 'Telegram',
-    href: 'https://t.me/K2solutionpro',
+    href: 'https://t.me/K2solutionstore',
     Icon: FaTelegramPlane,
     accent: 'bg-sky-500 text-white',
     external: true,
   },
   {
     label: 'Email',
-    href: 'mailto:info@k2solutionpro.com?subject=Order%20request',
+    href: 'mailto:info@k2solutionstore.com?subject=Order%20request',
     Icon: FaEnvelope,
     accent: 'bg-signal text-night-950',
     external: false,
